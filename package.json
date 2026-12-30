@@ -1,11 +1,20 @@
 {
   "name": "stream_upload",
-  "version": "0.1.6",
+  "version": "0.2.0",
   "description": "Node.js library to stream files to several storage locations (s3, local ...)",
   "license": "Apache-2.0",
-  "main": "index",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "LICENCE",
+    "readme.md"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
-    "test": "mocha test/test.js"
+    "test": "node --test test/test.js",
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -23,19 +32,16 @@
   },
   "homepage": "https://github.com/citizenos/stream_upload",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.513.0",
-    "@aws-sdk/lib-storage": "^3.515.0",
-    "fs-extra": "^11.2.0",
-    "mime-types": "^2.1.35",
-    "underscore": "^1.13.6",
-    "uuid": "^9.0.1"
+    "@aws-sdk/client-s3": "^3.1199.0",
+    "@aws-sdk/lib-storage": "^3.1199.0",
+    "fs-extra": "^11.4.1",
+    "mime-types": "^3.0.2",
+    "uuid": "^14.0.3"
   },
   "devDependencies": {
-    "eslint": "^8.56.0",
-    "mocha": "^10.3.0"
-  },
-  "eslintConfig": {
-    "root": true
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
   },
   "directories": {
     "test": "test"
